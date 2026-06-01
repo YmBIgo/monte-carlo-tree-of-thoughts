@@ -1,0 +1,4 @@
+monte_carlo_tree_*.json
+dist/
+node_modules/
+.DS_Store
